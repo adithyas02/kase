@@ -1,0 +1,30 @@
+.news-banner {
+  width: 100%;
+  margin: 0px auto;
+  position: relative;
+}
+
+.banner-img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+/* Dark fade overlay */
+.banner-overlay {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  padding: 20px;
+  border-radius: 12px;
+  background: linear-gradient(to top, rgba(0,0,0,0.7), transparent);
+}
+
+/* Headline text */
+.banner-text {
+  color: white;
+  font-size: 26px;
+  font-weight: 800;
+  margin: 0;
+}
